@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Roman Morozov — Software Engineer &amp; DevOps Engineer</title>
+  <desc id="desc">A dark navy banner with mint accents, software and automation labels, and an abstract stack of code cards.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101D2D"/><stop offset="1" stop-color="#0A111C"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#A8C6D9" stroke-opacity=".045"/>
+    </pattern>
+    <linearGradient id="card" x1="896" y1="98" x2="1168" y2="262" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A3041"/><stop offset="1" stop-color="#12222F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#grid)"/>
+  <rect x="0" y="60" width="5" height="240" rx="2.5" fill="#8BE4CE"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="64" y="70" fill="#8BE4CE" font-size="16" font-weight="600" letter-spacing="3">WERN-RM / GITHUB</text>
+    <text x="60" y="156" fill="#F0F6FC" font-size="68" font-weight="700" letter-spacing="-2">Roman Morozov</text>
+    <text x="64" y="211" fill="#B0BECD" font-size="28">Software Engineer &amp; DevOps Engineer</text>
+    <path d="M64 250H754" stroke="#2A3A49"/>
+    <text x="64" y="292" fill="#D3DEE8" font-size="17" letter-spacing="1">SOFTWARE</text>
+    <circle cx="190" cy="286" r="3" fill="#8BE4CE"/>
+    <text x="214" y="292" fill="#D3DEE8" font-size="17" letter-spacing="1">AUTOMATION</text>
+    <circle cx="356" cy="286" r="3" fill="#8BE4CE"/>
+    <text x="380" y="292" fill="#D3DEE8" font-size="17" letter-spacing="1">OPEN SOURCE</text>
+  </g>
+  <g stroke="#34495A" stroke-width="1.5">
+    <rect x="850" y="70" width="286" height="166" rx="14" fill="#101E2C"/>
+    <rect x="874" y="94" width="286" height="166" rx="14" fill="#142634"/>
+    <rect x="898" y="118" width="286" height="166" rx="14" fill="url(#card)"/>
+    <path d="M898 157H1184"/>
+  </g>
+  <circle cx="920" cy="138" r="4" fill="#8BE4CE"/>
+  <circle cx="936" cy="138" r="4" fill="#F2BC83"/>
+  <circle cx="952" cy="138" r="4" fill="#587082"/>
+  <path d="M975 185L950 210L975 235M1107 185L1132 210L1107 235M1054 181L1029 239" stroke="#8BE4CE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M862 290H946M1148 84H1204" stroke="#34495A" stroke-width="2"/>
+  <circle cx="1204" cy="84" r="4" fill="#F2BC83"/>
+</svg>
