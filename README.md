@@ -5,8 +5,6 @@
 <p align="center">
   <a href="mailto:r.morozov@rdd-lab.com">Email me</a>
   &nbsp;·&nbsp;
-  <a href="#selected-projects">Selected projects</a>
-  &nbsp;·&nbsp;
   <a href="https://github.com/Wern-rm?tab=repositories">All repositories</a>
 </p>
 
@@ -41,30 +39,6 @@ This profile brings together public projects from **[RDD Lab](https://github.com
   <br />
   <img src="./src/icons/forgejo.svg" alt="Forgejo" title="Forgejo" width="60" height="60" /><img src="./src/icons/github-actions.svg" alt="GitHub Actions — CI/CD" title="GitHub Actions — CI/CD" width="60" height="60" /><img src="./src/icons/teamcity.svg" alt="TeamCity" title="TeamCity" width="60" height="60" /><img src="./src/icons/proxmox.svg" alt="Proxmox VE" title="Proxmox VE" width="60" height="60" /><img src="./src/icons/pangolin.svg" alt="Pangolin" title="Pangolin" width="60" height="60" /><img src="./src/icons/authentik.svg" alt="authentik" title="authentik" width="60" height="60" />
 </p>
-
-## Selected projects
-
-### [Django-RMQ](https://github.com/RDDLab/Django-RMQ) · RDD Lab
-
-RabbitMQ integration for Django, with producer and consumer wrappers, automatic reconnection, and tools for managing broker connections and queues.
-
-`Python` `Django` `RabbitMQ` `Pika`
-
-[Documentation](https://django-rmq.rdd-lab.com/) · [PyPI](https://pypi.org/project/django-rmq/)
-
-### [Django-GC](https://github.com/RDDLab/Django-GC) · RDD Lab
-
-Typed runtime settings for Django, stored in the database and editable through Django Admin, with shared-cache support and optional Celery refresh.
-
-`Python` `Django` `Caching` `Runtime configuration`
-
-[Documentation](https://django-gc.rdd-lab.com/) · [PyPI](https://pypi.org/project/django-gc/)
-
-### [network-escpos](https://github.com/Wern-rm/network-escpos)
-
-A Python library for working with network ESC/POS printers.
-
-`Python` `ESC/POS` `Network printing`
 
 ---
 
